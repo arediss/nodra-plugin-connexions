@@ -1,0 +1,18 @@
+{
+  "name": "nodra-plugin-connexions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A side panel listing every connection in the diagram, with focus/zoom.",
+  "scripts": {
+    "build": "node build-plugin.mjs ."
+  },
+  "devDependencies": {
+    "@iconify/react": "^5.0.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@xyflow/react": "^12.3.6",
+    "esbuild": "^0.25.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "com.nodra.connexions",
+  "name": "Connexions",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "description": "Panneau table des connexions : surligne et zoome sur un lien.",
+  "author": "Nodra",
+  "permissions": ["panels", "flow-read", "flow-write"],
+  "main": "index.ts",
+  "category": "panels",
+  "keywords": ["connexions", "links", "panel"]
+}
